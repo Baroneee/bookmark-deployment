@@ -4,7 +4,7 @@ services:
     container_name: redis
 
   bookmark_service:
-    image: baroneee/baronee:v1.0.0
+    image: baroneee/baronee:v0.1.3
     restart: always
     container_name: bookmark_service
     env_file:
